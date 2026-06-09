@@ -1,0 +1,4 @@
+[2026-06-03 23:42:04,290] numexpr.utils - INFO - Note: NumExpr detected 18 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+[2026-06-03 23:42:04,290] numexpr.utils - INFO - NumExpr defaulting to 16 threads.
+[2026-06-03 23:42:05,534] root - INFO - Starting data ingestion method
+[2026-06-03 23:42:05,577] root - INFO - Train test split initiated

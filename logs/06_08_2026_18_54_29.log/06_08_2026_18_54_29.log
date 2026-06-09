@@ -1,0 +1,8 @@
+[2026-06-08 18:54:29,841] root - INFO - Starting data ingestion method
+[2026-06-08 18:54:29,901] root - INFO - Train test split initiated
+[2026-06-08 18:54:29,923] root - INFO - Data ingestion successfully
+[2026-06-08 18:54:29,931] root - INFO - Train aur Test data read ho gaya hai
+[2026-06-08 18:54:29,932] root - INFO - Categorical columns: ['Gender', 'Hormonal Changes', 'Family History', 'Race/Ethnicity', 'Body Weight', 'Calcium Intake', 'Vitamin D Intake', 'Physical Activity', 'Smoking', 'Alcohol Consumption', 'Medical Conditions', 'Medications', 'Prior Fractures']
+[2026-06-08 18:54:29,932] root - INFO - Numerical columns: ['Age']
+[2026-06-08 18:54:29,937] root - INFO - Preprocessor ko Train aur Test data par apply kar rahe hain...
+[2026-06-08 18:54:29,978] root - INFO - Processed object ko save kar rahe hain...

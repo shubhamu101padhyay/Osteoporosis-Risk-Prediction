@@ -1,0 +1,2 @@
+[2026-06-03 23:36:15,054] numexpr.utils - INFO - Note: NumExpr detected 18 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+[2026-06-03 23:36:15,054] numexpr.utils - INFO - NumExpr defaulting to 16 threads.

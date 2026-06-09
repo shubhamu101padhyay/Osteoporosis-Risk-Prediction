@@ -1,0 +1,2 @@
+[2026-06-08 20:20:08,376] root - INFO - Categorical columns: ['Gender', 'Hormonal Changes', 'Family History', 'Race/Ethnicity', 'Body Weight', 'Calcium Intake', 'Vitamin D Intake', 'Physical Activity', 'Smoking', 'Alcohol Consumption', 'Medical Conditions', 'Medications', 'Prior Fractures']
+[2026-06-08 20:20:08,376] root - INFO - Numerical columns: ['Age', 'Age_Hormonal_Risk', 'Age_Underweight_Risk', 'Sedentary_LowCalcium', 'FamilyHistory_Age_Risk', 'Combined_Risk_Score']

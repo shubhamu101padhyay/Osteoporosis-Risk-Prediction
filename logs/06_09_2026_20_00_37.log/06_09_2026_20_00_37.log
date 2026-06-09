@@ -1,0 +1,15 @@
+[2026-06-09 20:00:42,729] root - INFO - Starting data ingestion method
+[2026-06-09 20:00:42,760] root - INFO - Train test split initiated
+[2026-06-09 20:00:42,773] root - INFO - Data ingestion successfully
+[2026-06-09 20:00:42,779] root - INFO - Train aur Test data read ho gaya hai
+[2026-06-09 20:00:42,779] root - INFO - Categorical columns: ['Gender', 'Hormonal Changes', 'Family History', 'Race/Ethnicity', 'Body Weight', 'Calcium Intake', 'Vitamin D Intake', 'Physical Activity', 'Smoking', 'Alcohol Consumption', 'Medical Conditions', 'Medications', 'Prior Fractures']
+[2026-06-09 20:00:42,779] root - INFO - Numerical columns: ['Age', 'Age_Hormonal_Risk', 'Age_Underweight_Risk', 'Sedentary_LowCalcium', 'FamilyHistory_Age_Risk', 'Combined_Risk_Score']
+[2026-06-09 20:00:42,782] root - INFO - Preprocessor ko Train aur Test data par apply kar rahe hain...
+[2026-06-09 20:00:42,807] root - INFO - Processed object ko save kar rahe hain...
+[2026-06-09 20:00:42,811] root - INFO - Splitting training and test input
+[2026-06-09 20:00:42,811] root - INFO - Evaluating models
+[2026-06-09 20:00:43,113] root - INFO - Best model found:Random Forest
+[2026-06-09 20:00:43,124] root - INFO - Model Evaluation process started
+[2026-06-09 20:00:43,148] root - INFO - Model evaluation successfully complete ho gaya
+[2026-06-09 20:00:43,149] root - INFO - SHAP Evaluation shuru ho rahi hai
+[2026-06-09 20:00:43,158] shap - WARNING - Background dataset has 392 samples but max_samples=100. Subsampling to 100 samples for SHAP value computation. To use all samples, set max_samples=392 when initializing the masker.

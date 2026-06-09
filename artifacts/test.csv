@@ -1,0 +1,393 @@
+Id,Age,Gender,Hormonal Changes,Family History,Race/Ethnicity,Body Weight,Calcium Intake,Vitamin D Intake,Physical Activity,Smoking,Alcohol Consumption,Medical Conditions,Medications,Prior Fractures,Osteoporosis
+109583,20,Female,Postmenopausal,Yes,African American,Underweight,Adequate,Insufficient,Active,No,Moderate,Rheumatoid Arthritis,,No,0
+106603,73,Male,Postmenopausal,Yes,Asian,Normal,Adequate,Insufficient,Active,Yes,,Hyperthyroidism,Corticosteroids,No,1
+107658,30,Male,Normal,Yes,African American,Normal,Low,Sufficient,Sedentary,No,Moderate,Rheumatoid Arthritis,,No,1
+102810,65,Female,Postmenopausal,No,Caucasian,Normal,Adequate,Sufficient,Sedentary,No,Moderate,Rheumatoid Arthritis,,No,1
+103142,21,Female,Postmenopausal,Yes,Caucasian,Underweight,Low,Sufficient,Active,Yes,,Rheumatoid Arthritis,,No,0
+106594,66,Male,Normal,No,Caucasian,Underweight,Low,Sufficient,Active,Yes,,Rheumatoid Arthritis,Corticosteroids,No,1
+101203,59,Male,Normal,No,Caucasian,Normal,Adequate,Sufficient,Active,No,,,Corticosteroids,No,1
+104598,25,Female,Postmenopausal,No,Caucasian,Normal,Low,Insufficient,Sedentary,No,Moderate,Hyperthyroidism,Corticosteroids,No,0
+106862,25,Female,Postmenopausal,No,African American,Normal,Adequate,Insufficient,Active,No,,,Corticosteroids,Yes,1
+102078,31,Female,Postmenopausal,No,Caucasian,Underweight,Adequate,Insufficient,Sedentary,No,,,,Yes,1
+106477,55,Female,Postmenopausal,No,Caucasian,Normal,Low,Sufficient,Sedentary,Yes,Moderate,Hyperthyroidism,Corticosteroids,No,1
+101045,20,Female,Normal,No,Caucasian,Normal,Low,Sufficient,Sedentary,Yes,,Hyperthyroidism,,No,0
+102791,34,Male,Postmenopausal,No,Caucasian,Underweight,Adequate,Sufficient,Active,Yes,Moderate,Hyperthyroidism,,No,0
+102483,22,Male,Postmenopausal,Yes,Caucasian,Underweight,Adequate,Sufficient,Sedentary,Yes,,Rheumatoid Arthritis,,No,0
+102262,57,Female,Postmenopausal,No,African American,Normal,Adequate,Sufficient,Sedentary,No,Moderate,,Corticosteroids,No,1
+109913,34,Female,Postmenopausal,Yes,Asian,Normal,Adequate,Sufficient,Active,Yes,,Rheumatoid Arthritis,,Yes,1
+107801,25,Male,Postmenopausal,Yes,Caucasian,Normal,Adequate,Sufficient,Sedentary,No,,Hyperthyroidism,,No,0
+103749,43,Female,Normal,Yes,Caucasian,Normal,Low,Insufficient,Active,Yes,,Rheumatoid Arthritis,Corticosteroids,Yes,1
+108705,20,Female,Postmenopausal,Yes,Caucasian,Underweight,Low,Insufficient,Active,No,Moderate,Rheumatoid Arthritis,Corticosteroids,No,0
+104150,25,Female,Postmenopausal,No,African American,Normal,Low,Insufficient,Sedentary,Yes,,Rheumatoid Arthritis,Corticosteroids,No,1
+109573,23,Male,Postmenopausal,No,Asian,Normal,Adequate,Insufficient,Active,Yes,,,,No,1
+108786,18,Male,Postmenopausal,Yes,Asian,Normal,Low,Insufficient,Sedentary,Yes,,,,Yes,1
+106734,32,Female,Postmenopausal,Yes,African American,Underweight,Adequate,Sufficient,Active,No,Moderate,Hyperthyroidism,,Yes,1
+101639,32,Male,Normal,Yes,Asian,Underweight,Adequate,Insufficient,Sedentary,Yes,,,Corticosteroids,Yes,1
+106845,21,Male,Postmenopausal,No,African American,Underweight,Adequate,Sufficient,Sedentary,No,Moderate,,Corticosteroids,Yes,0
+106605,34,Male,Normal,Yes,Caucasian,Underweight,Low,Sufficient,Sedentary,No,Moderate,Hyperthyroidism,Corticosteroids,No,0
+109325,59,Female,Postmenopausal,No,Asian,Underweight,Adequate,Sufficient,Sedentary,Yes,,Hyperthyroidism,Corticosteroids,Yes,1
+103872,70,Male,Normal,No,Caucasian,Underweight,Low,Sufficient,Sedentary,Yes,Moderate,Rheumatoid Arthritis,,No,1
+103286,38,Female,Postmenopausal,Yes,Caucasian,Normal,Adequate,Insufficient,Sedentary,No,,Hyperthyroidism,,Yes,0
+101061,22,Male,Postmenopausal,Yes,Caucasian,Normal,Low,Insufficient,Active,No,Moderate,Hyperthyroidism,,No,0
+108839,29,Female,Postmenopausal,No,Caucasian,Normal,Low,Sufficient,Active,No,Moderate,,Corticosteroids,Yes,0
+104108,88,Female,Postmenopausal,No,Caucasian,Normal,Adequate,Sufficient,Active,Yes,,Rheumatoid Arthritis,Corticosteroids,No,1
+102898,34,Female,Postmenopausal,Yes,African American,Underweight,Adequate,Sufficient,Active,No,Moderate,Rheumatoid Arthritis,Corticosteroids,No,0
+104474,21,Female,Postmenopausal,Yes,African American,Underweight,Low,Insufficient,Sedentary,Yes,,Rheumatoid Arthritis,,Yes,0
+106817,18,Male,Postmenopausal,Yes,Caucasian,Normal,Low,Sufficient,Active,Yes,Moderate,Rheumatoid Arthritis,,No,0
+102825,34,Female,Postmenopausal,Yes,African American,Normal,Adequate,Insufficient,Active,Yes,Moderate,Hyperthyroidism,Corticosteroids,No,1
+104164,19,Female,Postmenopausal,Yes,Asian,Normal,Low,Insufficient,Sedentary,Yes,,Rheumatoid Arthritis,Corticosteroids,No,0
+102267,64,Male,Postmenopausal,Yes,Asian,Underweight,Adequate,Sufficient,Sedentary,No,,Rheumatoid Arthritis,,No,1
+107226,18,Male,Postmenopausal,No,African American,Underweight,Low,Sufficient,Active,No,Moderate,Hyperthyroidism,,Yes,0
+102335,19,Female,Postmenopausal,No,Caucasian,Normal,Low,Sufficient,Sedentary,Yes,,,,Yes,0
+109783,29,Female,Postmenopausal,No,African American,Normal,Adequate,Insufficient,Active,No,Moderate,,,No,0
+104627,33,Male,Normal,Yes,African American,Underweight,Low,Sufficient,Sedentary,No,Moderate,Hyperthyroidism,,No,1
+109233,33,Female,Normal,No,Caucasian,Normal,Adequate,Sufficient,Active,Yes,,Rheumatoid Arthritis,Corticosteroids,Yes,1
+103922,41,Male,Normal,Yes,Caucasian,Underweight,Low,Insufficient,Sedentary,Yes,Moderate,Rheumatoid Arthritis,Corticosteroids,No,1
+105163,21,Female,Normal,Yes,African American,Normal,Adequate,Insufficient,Active,No,,Rheumatoid Arthritis,Corticosteroids,Yes,1
+103697,35,Male,Normal,Yes,Asian,Underweight,Low,Sufficient,Sedentary,No,Moderate,,Corticosteroids,No,0
+109621,18,Female,Postmenopausal,No,Caucasian,Normal,Adequate,Sufficient,Sedentary,No,,,,Yes,0
+102088,29,Male,Postmenopausal,No,African American,Underweight,Adequate,Insufficient,Sedentary,Yes,,Hyperthyroidism,,No,0
+101489,46,Male,Postmenopausal,Yes,Caucasian,Normal,Low,Insufficient,Sedentary,Yes,,Rheumatoid Arthritis,,Yes,1
+103148,34,Male,Postmenopausal,No,African American,Underweight,Low,Sufficient,Active,Yes,Moderate,Rheumatoid Arthritis,Corticosteroids,Yes,1
+104277,34,Male,Postmenopausal,No,African American,Normal,Adequate,Sufficient,Sedentary,No,Moderate,,,Yes,0
+108595,18,Female,Postmenopausal,No,Caucasian,Underweight,Low,Insufficient,Sedentary,Yes,Moderate,Hyperthyroidism,Corticosteroids,Yes,1
+105569,62,Female,Postmenopausal,No,Asian,Normal,Low,Sufficient,Active,No,Moderate,,Corticosteroids,No,1
+101940,34,Female,Normal,Yes,Caucasian,Normal,Low,Insufficient,Active,Yes,,Hyperthyroidism,,No,0
+106466,29,Female,Postmenopausal,No,Caucasian,Normal,Low,Sufficient,Active,No,Moderate,Rheumatoid Arthritis,Corticosteroids,Yes,0
+105815,35,Male,Postmenopausal,Yes,Caucasian,Underweight,Low,Sufficient,Active,No,,Rheumatoid Arthritis,Corticosteroids,No,1
+106893,21,Male,Normal,No,African American,Normal,Adequate,Sufficient,Sedentary,No,Moderate,,Corticosteroids,No,0
+101375,50,Male,Normal,No,Caucasian,Underweight,Low,Insufficient,Active,No,Moderate,Rheumatoid Arthritis,Corticosteroids,No,1
+107310,26,Male,Normal,No,Asian,Normal,Low,Sufficient,Active,Yes,,Rheumatoid Arthritis,,Yes,0
+106250,25,Male,Postmenopausal,Yes,Caucasian,Normal,Adequate,Insufficient,Sedentary,Yes,,Hyperthyroidism,,No,1
+104329,25,Female,Normal,No,Caucasian,Underweight,Adequate,Sufficient,Sedentary,Yes,,,Corticosteroids,Yes,0
+101166,23,Male,Normal,Yes,Caucasian,Normal,Adequate,Insufficient,Sedentary,No,,,,Yes,0
+106320,22,Male,Normal,No,African American,Normal,Low,Insufficient,Sedentary,Yes,,,,No,0
+103218,66,Male,Postmenopausal,Yes,African American,Normal,Adequate,Sufficient,Active,Yes,,Rheumatoid Arthritis,Corticosteroids,Yes,1
+107872,33,Male,Normal,Yes,African American,Underweight,Low,Insufficient,Sedentary,No,Moderate,Hyperthyroidism,,Yes,1
+109854,20,Female,Normal,No,Asian,Normal,Adequate,Sufficient,Sedentary,Yes,,,,Yes,1
+102549,75,Male,Normal,No,Asian,Underweight,Low,Sufficient,Active,Yes,,Hyperthyroidism,Corticosteroids,No,1
+108704,21,Male,Postmenopausal,Yes,Asian,Normal,Low,Sufficient,Sedentary,No,Moderate,,Corticosteroids,No,0
+106753,27,Female,Normal,No,Asian,Normal,Low,Sufficient,Sedentary,No,,,Corticosteroids,Yes,1
+105168,79,Male,Normal,Yes,Asian,Underweight,Low,Insufficient,Active,Yes,Moderate,,,Yes,1
+109505,23,Male,Postmenopausal,No,African American,Normal,Adequate,Sufficient,Active,Yes,Moderate,,Corticosteroids,Yes,0
+101148,21,Male,Normal,Yes,Asian,Normal,Adequate,Insufficient,Sedentary,Yes,Moderate,Rheumatoid Arthritis,Corticosteroids,No,1
+103479,26,Female,Normal,No,Asian,Normal,Adequate,Sufficient,Sedentary,No,,Rheumatoid Arthritis,,No,0
+104936,34,Male,Postmenopausal,No,Caucasian,Normal,Adequate,Sufficient,Sedentary,No,,Rheumatoid Arthritis,,No,0
+109785,22,Male,Normal,Yes,Caucasian,Normal,Low,Sufficient,Sedentary,Yes,,,Corticosteroids,Yes,0
+101926,18,Female,Normal,Yes,Caucasian,Normal,Adequate,Insufficient,Active,Yes,Moderate,,Corticosteroids,Yes,0
+109591,22,Female,Normal,No,Asian,Normal,Adequate,Sufficient,Active,Yes,,,Corticosteroids,No,0
+103082,36,Female,Normal,Yes,African American,Underweight,Low,Sufficient,Sedentary,Yes,Moderate,,,Yes,1
+103555,21,Male,Normal,No,Caucasian,Underweight,Low,Sufficient,Sedentary,No,,Hyperthyroidism,,No,1
+103254,65,Female,Normal,Yes,Caucasian,Underweight,Low,Sufficient,Active,Yes,Moderate,Rheumatoid Arthritis,Corticosteroids,No,1
+107887,18,Female,Normal,No,African American,Normal,Low,Sufficient,Sedentary,Yes,,Rheumatoid Arthritis,Corticosteroids,Yes,1
+109005,35,Male,Normal,No,Caucasian,Underweight,Adequate,Insufficient,Active,Yes,,,Corticosteroids,No,0
+107810,23,Female,Normal,No,Caucasian,Normal,Low,Insufficient,Sedentary,No,,,,No,0
+104954,61,Female,Normal,Yes,Caucasian,Underweight,Adequate,Insufficient,Sedentary,Yes,,Rheumatoid Arthritis,,Yes,1
+105464,68,Female,Normal,Yes,African American,Underweight,Adequate,Sufficient,Sedentary,Yes,Moderate,Rheumatoid Arthritis,,No,1
+105418,27,Male,Normal,No,Caucasian,Underweight,Low,Insufficient,Active,Yes,Moderate,,,No,1
+105982,34,Female,Postmenopausal,No,Caucasian,Normal,Low,Sufficient,Active,No,Moderate,Rheumatoid Arthritis,,No,0
+102226,20,Female,Normal,Yes,Caucasian,Normal,Low,Insufficient,Active,No,Moderate,Hyperthyroidism,,No,1
+108346,20,Male,Normal,No,African American,Underweight,Adequate,Sufficient,Sedentary,No,Moderate,,,No,0
+109493,36,Male,Postmenopausal,Yes,African American,Underweight,Adequate,Insufficient,Sedentary,Yes,Moderate,Rheumatoid Arthritis,Corticosteroids,No,1
+103856,25,Female,Postmenopausal,No,Caucasian,Underweight,Adequate,Insufficient,Sedentary,Yes,,Hyperthyroidism,,Yes,0
+105412,42,Male,Postmenopausal,No,African American,Underweight,Low,Insufficient,Active,Yes,Moderate,Rheumatoid Arthritis,Corticosteroids,Yes,1
+102468,42,Male,Normal,Yes,Asian,Normal,Low,Sufficient,Sedentary,No,Moderate,,,Yes,1
+104220,30,Female,Normal,Yes,Asian,Underweight,Low,Sufficient,Active,No,,Rheumatoid Arthritis,Corticosteroids,Yes,1
+101368,23,Male,Normal,No,Caucasian,Underweight,Low,Insufficient,Sedentary,No,,Hyperthyroidism,,No,0
+108090,19,Male,Normal,No,African American,Normal,Low,Sufficient,Active,Yes,,Rheumatoid Arthritis,,No,0
+102247,29,Male,Postmenopausal,No,Caucasian,Underweight,Adequate,Insufficient,Sedentary,Yes,Moderate,Hyperthyroidism,,Yes,0
+101764,32,Male,Normal,No,Caucasian,Underweight,Low,Sufficient,Active,No,Moderate,Rheumatoid Arthritis,Corticosteroids,No,1
+106282,58,Male,Postmenopausal,Yes,Caucasian,Normal,Adequate,Insufficient,Active,No,,Rheumatoid Arthritis,Corticosteroids,Yes,1
+102352,71,Male,Postmenopausal,Yes,Asian,Underweight,Low,Insufficient,Active,Yes,Moderate,,,No,1
+103275,81,Female,Normal,No,African American,Underweight,Adequate,Sufficient,Sedentary,No,Moderate,Hyperthyroidism,Corticosteroids,Yes,1
+101556,18,Female,Normal,No,African American,Underweight,Low,Insufficient,Active,No,,Hyperthyroidism,Corticosteroids,Yes,1
+101191,72,Male,Postmenopausal,Yes,Asian,Normal,Adequate,Sufficient,Active,Yes,,Rheumatoid Arthritis,,Yes,1
+101784,54,Male,Postmenopausal,Yes,Asian,Underweight,Adequate,Insufficient,Active,No,,Hyperthyroidism,,Yes,1
+101142,73,Male,Postmenopausal,No,African American,Underweight,Low,Insufficient,Active,No,,Rheumatoid Arthritis,Corticosteroids,Yes,1
+106290,38,Male,Normal,Yes,African American,Normal,Low,Sufficient,Active,Yes,,Hyperthyroidism,,No,0
+106308,74,Male,Normal,Yes,Asian,Normal,Adequate,Sufficient,Active,No,Moderate,Hyperthyroidism,Corticosteroids,Yes,1
+107347,29,Female,Normal,Yes,Asian,Underweight,Adequate,Sufficient,Active,Yes,,,Corticosteroids,No,0
+107745,34,Female,Postmenopausal,Yes,Asian,Underweight,Low,Insufficient,Sedentary,Yes,,,,No,0
+103919,77,Male,Postmenopausal,No,Asian,Underweight,Adequate,Insufficient,Sedentary,No,,Hyperthyroidism,Corticosteroids,No,1
+107322,42,Female,Normal,No,African American,Normal,Low,Insufficient,Sedentary,No,,Hyperthyroidism,Corticosteroids,Yes,1
+109818,21,Female,Postmenopausal,No,Caucasian,Underweight,Adequate,Insufficient,Sedentary,No,,,,Yes,0
+105157,26,Male,Normal,No,African American,Underweight,Adequate,Insufficient,Active,No,,,,Yes,0
+104524,21,Female,Normal,Yes,Caucasian,Underweight,Low,Insufficient,Sedentary,Yes,Moderate,Hyperthyroidism,Corticosteroids,No,0
+101984,20,Female,Normal,No,Asian,Underweight,Adequate,Sufficient,Active,No,,,,No,0
+105952,71,Female,Postmenopausal,No,Caucasian,Underweight,Low,Insufficient,Active,Yes,Moderate,Hyperthyroidism,,No,1
+103030,34,Male,Normal,Yes,African American,Normal,Low,Insufficient,Sedentary,Yes,Moderate,,Corticosteroids,Yes,0
+104441,38,Male,Normal,Yes,Caucasian,Underweight,Adequate,Insufficient,Active,No,,,,No,0
+109259,20,Female,Postmenopausal,Yes,Asian,Normal,Low,Insufficient,Active,No,Moderate,Rheumatoid Arthritis,Corticosteroids,Yes,0
+105793,76,Male,Normal,No,Asian,Underweight,Low,Sufficient,Sedentary,No,,,,Yes,1
+109209,34,Female,Postmenopausal,No,African American,Underweight,Adequate,Sufficient,Active,No,Moderate,Hyperthyroidism,Corticosteroids,Yes,1
+103979,46,Female,Postmenopausal,No,Caucasian,Normal,Low,Sufficient,Sedentary,No,Moderate,Rheumatoid Arthritis,,Yes,1
+105739,35,Male,Postmenopausal,No,Caucasian,Normal,Low,Sufficient,Sedentary,No,,,,No,0
+105446,29,Male,Postmenopausal,Yes,Asian,Normal,Low,Sufficient,Active,No,,,Corticosteroids,No,0
+108116,29,Female,Normal,No,African American,Normal,Adequate,Insufficient,Active,Yes,,,Corticosteroids,Yes,0
+107149,19,Male,Postmenopausal,Yes,Asian,Underweight,Low,Insufficient,Active,Yes,Moderate,Hyperthyroidism,Corticosteroids,Yes,0
+103632,34,Female,Postmenopausal,No,African American,Normal,Adequate,Insufficient,Sedentary,No,Moderate,Hyperthyroidism,Corticosteroids,Yes,0
+106162,88,Female,Postmenopausal,No,Caucasian,Normal,Low,Sufficient,Active,Yes,,Hyperthyroidism,,No,1
+105195,29,Male,Normal,Yes,African American,Normal,Low,Sufficient,Sedentary,Yes,,Hyperthyroidism,,No,0
+103914,21,Female,Postmenopausal,No,Asian,Normal,Adequate,Sufficient,Active,Yes,,Hyperthyroidism,,No,0
+101625,77,Male,Normal,Yes,Asian,Normal,Low,Sufficient,Sedentary,No,Moderate,Hyperthyroidism,,No,1
+104575,18,Female,Postmenopausal,No,Caucasian,Underweight,Adequate,Sufficient,Active,Yes,,,Corticosteroids,Yes,0
+107512,25,Male,Normal,Yes,African American,Normal,Adequate,Insufficient,Active,No,,,,Yes,0
+103960,21,Male,Normal,Yes,Asian,Normal,Low,Sufficient,Sedentary,No,Moderate,,Corticosteroids,No,0
+108057,38,Female,Normal,No,Caucasian,Underweight,Adequate,Sufficient,Active,Yes,Moderate,Hyperthyroidism,,No,0
+108304,44,Male,Postmenopausal,No,African American,Underweight,Adequate,Sufficient,Active,Yes,,Hyperthyroidism,,Yes,1
+106160,23,Female,Normal,Yes,Caucasian,Underweight,Adequate,Insufficient,Sedentary,No,,Rheumatoid Arthritis,,Yes,0
+102074,25,Female,Postmenopausal,No,African American,Underweight,Low,Sufficient,Active,Yes,,,Corticosteroids,No,0
+108543,19,Female,Postmenopausal,No,Caucasian,Normal,Low,Sufficient,Active,Yes,,,,No,0
+107660,34,Female,Normal,Yes,Caucasian,Underweight,Low,Insufficient,Sedentary,No,Moderate,,Corticosteroids,No,0
+103537,23,Male,Normal,Yes,Caucasian,Normal,Low,Insufficient,Active,No,,,,No,1
+107083,80,Male,Normal,Yes,Caucasian,Normal,Adequate,Insufficient,Active,No,Moderate,Hyperthyroidism,,Yes,1
+103554,22,Male,Postmenopausal,No,Caucasian,Normal,Adequate,Insufficient,Sedentary,Yes,,Rheumatoid Arthritis,Corticosteroids,Yes,0
+105144,35,Male,Normal,No,African American,Underweight,Adequate,Insufficient,Sedentary,Yes,Moderate,Hyperthyroidism,,No,0
+107665,32,Male,Normal,No,Asian,Normal,Adequate,Sufficient,Active,No,Moderate,Rheumatoid Arthritis,,Yes,1
+102007,83,Male,Postmenopausal,Yes,Asian,Underweight,Low,Insufficient,Sedentary,Yes,Moderate,Hyperthyroidism,Corticosteroids,Yes,1
+108457,35,Male,Normal,Yes,Caucasian,Normal,Low,Sufficient,Active,No,,Rheumatoid Arthritis,Corticosteroids,Yes,0
+107805,50,Female,Postmenopausal,Yes,Caucasian,Normal,Adequate,Sufficient,Active,No,,Hyperthyroidism,,Yes,1
+102887,84,Female,Postmenopausal,Yes,African American,Normal,Low,Insufficient,Sedentary,No,Moderate,Hyperthyroidism,Corticosteroids,Yes,1
+109277,19,Male,Normal,No,Caucasian,Normal,Adequate,Sufficient,Sedentary,No,Moderate,Hyperthyroidism,,Yes,0
+105677,88,Male,Normal,No,Asian,Normal,Low,Insufficient,Sedentary,No,,,,No,1
+104558,18,Female,Normal,No,Asian,Underweight,Low,Sufficient,Active,No,Moderate,Hyperthyroidism,,Yes,0
+103753,25,Male,Normal,Yes,Asian,Underweight,Adequate,Insufficient,Sedentary,Yes,,,,No,0
+108938,34,Male,Postmenopausal,No,Caucasian,Underweight,Adequate,Sufficient,Active,No,,Rheumatoid Arthritis,Corticosteroids,No,0
+106962,21,Male,Postmenopausal,No,African American,Normal,Adequate,Sufficient,Active,Yes,Moderate,,,Yes,0
+105099,19,Male,Normal,No,African American,Underweight,Low,Sufficient,Sedentary,No,,Rheumatoid Arthritis,,Yes,0
+109612,52,Female,Normal,No,Asian,Normal,Low,Sufficient,Sedentary,Yes,Moderate,,Corticosteroids,No,1
+103498,25,Male,Postmenopausal,No,Asian,Normal,Adequate,Insufficient,Sedentary,Yes,Moderate,,,Yes,0
+104297,22,Male,Postmenopausal,Yes,Caucasian,Underweight,Adequate,Sufficient,Active,No,,Hyperthyroidism,Corticosteroids,No,0
+108176,46,Female,Normal,No,Caucasian,Underweight,Adequate,Sufficient,Sedentary,No,Moderate,Hyperthyroidism,Corticosteroids,No,1
+103244,25,Male,Postmenopausal,No,Asian,Underweight,Low,Sufficient,Active,No,,Rheumatoid Arthritis,,Yes,0
+102772,57,Female,Normal,Yes,Asian,Underweight,Low,Sufficient,Active,Yes,,Rheumatoid Arthritis,Corticosteroids,No,1
+104332,44,Male,Postmenopausal,Yes,African American,Underweight,Adequate,Sufficient,Active,No,Moderate,Hyperthyroidism,,Yes,1
+107347,43,Male,Normal,No,Asian,Underweight,Low,Sufficient,Sedentary,No,,,Corticosteroids,No,1
+103259,44,Female,Postmenopausal,Yes,African American,Normal,Low,Sufficient,Sedentary,No,Moderate,,,Yes,1
+103375,22,Female,Normal,No,Caucasian,Underweight,Low,Insufficient,Sedentary,No,Moderate,Hyperthyroidism,,No,1
+105224,40,Female,Postmenopausal,Yes,Caucasian,Normal,Adequate,Sufficient,Active,No,,Hyperthyroidism,,Yes,1
+108411,19,Male,Normal,No,African American,Normal,Low,Sufficient,Active,No,,Rheumatoid Arthritis,Corticosteroids,Yes,0
+103688,34,Male,Postmenopausal,No,Asian,Underweight,Adequate,Sufficient,Sedentary,Yes,Moderate,Rheumatoid Arthritis,,Yes,1
+102696,25,Female,Normal,No,Caucasian,Normal,Adequate,Insufficient,Sedentary,Yes,Moderate,Hyperthyroidism,,No,0
+107480,22,Female,Postmenopausal,No,Asian,Normal,Adequate,Insufficient,Active,Yes,,Hyperthyroidism,Corticosteroids,No,0
+108023,20,Male,Normal,Yes,Caucasian,Underweight,Low,Sufficient,Sedentary,No,Moderate,,Corticosteroids,No,1
+103676,23,Male,Normal,No,African American,Normal,Low,Sufficient,Active,Yes,,Hyperthyroidism,Corticosteroids,Yes,0
+108060,20,Male,Postmenopausal,Yes,Asian,Normal,Low,Sufficient,Active,Yes,,,Corticosteroids,Yes,0
+106740,47,Male,Postmenopausal,Yes,African American,Normal,Adequate,Sufficient,Sedentary,Yes,,Rheumatoid Arthritis,,No,1
+107526,32,Male,Normal,Yes,African American,Underweight,Low,Sufficient,Active,No,,Rheumatoid Arthritis,Corticosteroids,No,1
+102854,67,Male,Postmenopausal,Yes,African American,Normal,Adequate,Sufficient,Active,Yes,,,,No,1
+108581,31,Female,Postmenopausal,No,Asian,Normal,Low,Sufficient,Active,Yes,,Hyperthyroidism,,Yes,1
+103172,21,Female,Normal,Yes,African American,Normal,Low,Sufficient,Active,Yes,Moderate,Rheumatoid Arthritis,,Yes,0
+103245,18,Female,Normal,Yes,Caucasian,Underweight,Low,Insufficient,Active,No,Moderate,Hyperthyroidism,Corticosteroids,No,0
+103946,77,Female,Postmenopausal,Yes,Asian,Normal,Low,Sufficient,Active,No,,,,Yes,1
+108920,21,Female,Normal,Yes,Caucasian,Normal,Low,Sufficient,Active,No,,Rheumatoid Arthritis,Corticosteroids,Yes,0
+106959,42,Male,Postmenopausal,No,Caucasian,Normal,Adequate,Sufficient,Active,No,Moderate,Hyperthyroidism,Corticosteroids,Yes,1
+108182,20,Female,Normal,No,Caucasian,Normal,Low,Sufficient,Sedentary,No,Moderate,,,Yes,1
+106370,18,Female,Normal,Yes,Asian,Underweight,Low,Sufficient,Active,No,Moderate,,,No,0
+108232,74,Female,Postmenopausal,No,African American,Normal,Low,Sufficient,Sedentary,Yes,,Rheumatoid Arthritis,Corticosteroids,No,1
+107416,24,Female,Normal,No,Caucasian,Normal,Adequate,Insufficient,Sedentary,Yes,,Rheumatoid Arthritis,Corticosteroids,Yes,1
+104620,66,Female,Postmenopausal,No,Caucasian,Underweight,Low,Sufficient,Sedentary,Yes,,,Corticosteroids,Yes,1
+101290,18,Female,Postmenopausal,Yes,African American,Normal,Low,Sufficient,Active,No,Moderate,Hyperthyroidism,,Yes,0
+108218,53,Female,Normal,Yes,Caucasian,Underweight,Low,Insufficient,Active,No,Moderate,Hyperthyroidism,Corticosteroids,Yes,1
+109250,21,Male,Postmenopausal,No,Caucasian,Normal,Low,Insufficient,Active,Yes,,Rheumatoid Arthritis,Corticosteroids,No,0
+107860,54,Female,Normal,Yes,Caucasian,Normal,Low,Sufficient,Active,No,Moderate,Rheumatoid Arthritis,,No,1
+106170,75,Female,Postmenopausal,No,African American,Normal,Low,Sufficient,Active,Yes,,Rheumatoid Arthritis,,Yes,1
+109415,20,Male,Normal,Yes,Asian,Underweight,Low,Insufficient,Sedentary,No,Moderate,,,Yes,0
+103704,18,Female,Postmenopausal,Yes,Asian,Normal,Adequate,Sufficient,Active,Yes,,,,No,0
+105928,19,Female,Normal,Yes,Asian,Underweight,Low,Insufficient,Active,No,,Rheumatoid Arthritis,Corticosteroids,Yes,0
+102480,21,Female,Postmenopausal,No,African American,Underweight,Adequate,Insufficient,Sedentary,Yes,,Rheumatoid Arthritis,,Yes,0
+102773,20,Female,Postmenopausal,No,African American,Underweight,Low,Insufficient,Sedentary,No,Moderate,Hyperthyroidism,,Yes,0
+102960,19,Male,Postmenopausal,No,Caucasian,Underweight,Low,Insufficient,Sedentary,No,Moderate,,,Yes,0
+109763,44,Female,Postmenopausal,No,Caucasian,Underweight,Adequate,Sufficient,Active,Yes,Moderate,Rheumatoid Arthritis,,Yes,1
+107477,19,Female,Postmenopausal,Yes,Caucasian,Normal,Low,Sufficient,Sedentary,No,,,,Yes,0
+107791,90,Male,Normal,No,African American,Normal,Adequate,Insufficient,Sedentary,Yes,Moderate,Hyperthyroidism,,Yes,1
+107298,42,Female,Postmenopausal,Yes,Caucasian,Underweight,Adequate,Sufficient,Active,Yes,Moderate,Hyperthyroidism,,No,1
+109744,23,Female,Normal,No,African American,Underweight,Low,Sufficient,Active,Yes,,Hyperthyroidism,,Yes,0
+102220,28,Female,Normal,Yes,African American,Normal,Low,Insufficient,Active,Yes,Moderate,,Corticosteroids,No,1
+102278,69,Male,Postmenopausal,Yes,Caucasian,Normal,Adequate,Sufficient,Sedentary,Yes,Moderate,Rheumatoid Arthritis,Corticosteroids,Yes,1
+101417,26,Male,Postmenopausal,No,African American,Normal,Adequate,Sufficient,Sedentary,Yes,,Hyperthyroidism,Corticosteroids,No,0
+108578,81,Female,Normal,No,African American,Normal,Low,Sufficient,Sedentary,No,,Hyperthyroidism,,No,1
+104573,18,Male,Postmenopausal,No,African American,Underweight,Adequate,Sufficient,Active,Yes,Moderate,Rheumatoid Arthritis,,No,0
+109996,18,Female,Postmenopausal,No,Caucasian,Normal,Adequate,Sufficient,Active,Yes,Moderate,Hyperthyroidism,Corticosteroids,No,0
+104330,35,Male,Postmenopausal,No,African American,Underweight,Adequate,Insufficient,Sedentary,No,,,,Yes,0
+106389,23,Male,Normal,Yes,Caucasian,Underweight,Adequate,Insufficient,Sedentary,No,,Hyperthyroidism,,Yes,1
+103535,53,Male,Normal,Yes,African American,Underweight,Adequate,Insufficient,Active,No,Moderate,Hyperthyroidism,Corticosteroids,Yes,1
+104241,26,Female,Normal,No,Asian,Normal,Low,Sufficient,Active,No,Moderate,,,No,0
+105648,71,Male,Postmenopausal,Yes,African American,Underweight,Low,Sufficient,Active,Yes,,,,Yes,1
+101047,29,Female,Postmenopausal,No,Asian,Normal,Adequate,Insufficient,Sedentary,No,Moderate,Rheumatoid Arthritis,,Yes,0
+105805,19,Male,Normal,Yes,Caucasian,Normal,Adequate,Insufficient,Sedentary,No,,,,No,0
+106373,87,Male,Normal,No,African American,Underweight,Adequate,Insufficient,Sedentary,No,,Hyperthyroidism,,No,1
+105711,34,Female,Normal,Yes,African American,Underweight,Adequate,Sufficient,Active,Yes,,,Corticosteroids,Yes,1
+106090,42,Female,Normal,No,Caucasian,Underweight,Low,Sufficient,Active,Yes,,Rheumatoid Arthritis,,No,1
+109641,18,Female,Normal,Yes,Asian,Underweight,Low,Sufficient,Active,Yes,Moderate,,Corticosteroids,Yes,0
+109720,34,Male,Normal,Yes,African American,Normal,Low,Sufficient,Sedentary,No,,Rheumatoid Arthritis,,Yes,0
+109272,73,Male,Normal,Yes,African American,Normal,Adequate,Insufficient,Sedentary,Yes,Moderate,Hyperthyroidism,,No,1
+103250,35,Male,Postmenopausal,Yes,African American,Underweight,Adequate,Insufficient,Sedentary,Yes,,Rheumatoid Arthritis,,Yes,1
+108819,88,Female,Normal,No,Asian,Normal,Adequate,Sufficient,Active,No,Moderate,,,Yes,1
+101330,19,Female,Normal,No,African American,Underweight,Adequate,Sufficient,Active,No,,,,Yes,0
+108719,88,Male,Postmenopausal,No,Caucasian,Normal,Adequate,Sufficient,Active,Yes,,Rheumatoid Arthritis,Corticosteroids,No,1
+109504,68,Male,Normal,No,Asian,Underweight,Low,Sufficient,Sedentary,No,,,Corticosteroids,Yes,1
+109903,52,Male,Normal,No,Asian,Underweight,Low,Sufficient,Sedentary,No,Moderate,Hyperthyroidism,,No,1
+106746,85,Male,Postmenopausal,Yes,Caucasian,Underweight,Adequate,Sufficient,Sedentary,Yes,Moderate,Rheumatoid Arthritis,,Yes,1
+108949,19,Female,Normal,Yes,Caucasian,Normal,Adequate,Sufficient,Active,Yes,Moderate,Hyperthyroidism,Corticosteroids,No,0
+102158,67,Female,Postmenopausal,Yes,Caucasian,Normal,Low,Sufficient,Active,No,Moderate,Rheumatoid Arthritis,,No,1
+106610,88,Male,Postmenopausal,No,Caucasian,Normal,Low,Sufficient,Active,No,,,Corticosteroids,Yes,1
+105413,42,Female,Postmenopausal,Yes,African American,Underweight,Adequate,Sufficient,Active,Yes,Moderate,Rheumatoid Arthritis,,No,1
+102769,50,Male,Postmenopausal,Yes,African American,Normal,Low,Insufficient,Active,Yes,Moderate,,,No,1
+105447,76,Female,Normal,Yes,Asian,Normal,Low,Insufficient,Active,No,,Hyperthyroidism,Corticosteroids,Yes,1
+104202,74,Female,Normal,No,Asian,Normal,Low,Sufficient,Active,No,Moderate,,,No,1
+106963,21,Female,Postmenopausal,No,Caucasian,Underweight,Low,Sufficient,Active,No,Moderate,,,Yes,0
+102789,35,Female,Normal,Yes,Caucasian,Underweight,Adequate,Insufficient,Sedentary,Yes,,,,Yes,0
+105282,32,Male,Postmenopausal,No,Asian,Normal,Adequate,Insufficient,Sedentary,No,Moderate,Rheumatoid Arthritis,Corticosteroids,Yes,1
+106765,25,Male,Postmenopausal,Yes,African American,Normal,Low,Insufficient,Sedentary,No,Moderate,,,No,0
+106778,52,Male,Normal,No,Caucasian,Underweight,Adequate,Sufficient,Sedentary,Yes,,,Corticosteroids,No,1
+106155,34,Female,Postmenopausal,Yes,Asian,Underweight,Adequate,Insufficient,Sedentary,No,Moderate,Hyperthyroidism,,No,0
+107116,64,Female,Normal,No,Asian,Normal,Low,Sufficient,Sedentary,Yes,Moderate,Rheumatoid Arthritis,,Yes,1
+101844,20,Female,Postmenopausal,Yes,Asian,Normal,Adequate,Sufficient,Sedentary,No,Moderate,Rheumatoid Arthritis,,Yes,0
+109204,22,Female,Normal,Yes,African American,Normal,Low,Insufficient,Sedentary,No,,Rheumatoid Arthritis,,No,0
+109638,21,Female,Postmenopausal,Yes,African American,Underweight,Adequate,Sufficient,Active,No,,Rheumatoid Arthritis,Corticosteroids,No,0
+104203,54,Male,Postmenopausal,No,African American,Underweight,Adequate,Sufficient,Sedentary,No,,Hyperthyroidism,,No,1
+109679,35,Male,Postmenopausal,Yes,Caucasian,Normal,Adequate,Insufficient,Sedentary,No,,,,No,0
+107486,47,Male,Normal,Yes,African American,Normal,Adequate,Sufficient,Active,No,Moderate,Rheumatoid Arthritis,Corticosteroids,Yes,1
+108179,21,Male,Postmenopausal,No,African American,Normal,Adequate,Insufficient,Active,No,Moderate,,Corticosteroids,No,0
+104175,62,Female,Normal,Yes,African American,Underweight,Adequate,Sufficient,Active,No,,Rheumatoid Arthritis,Corticosteroids,Yes,1
+106618,29,Male,Postmenopausal,No,Caucasian,Underweight,Low,Insufficient,Sedentary,Yes,,,Corticosteroids,Yes,0
+106915,22,Female,Postmenopausal,No,Asian,Normal,Low,Sufficient,Sedentary,No,,Rheumatoid Arthritis,Corticosteroids,Yes,0
+107907,36,Female,Postmenopausal,No,Asian,Underweight,Low,Sufficient,Sedentary,No,,Hyperthyroidism,Corticosteroids,No,1
+109652,66,Male,Postmenopausal,No,African American,Underweight,Adequate,Sufficient,Active,Yes,,Rheumatoid Arthritis,,Yes,1
+101327,19,Female,Postmenopausal,Yes,Caucasian,Underweight,Low,Sufficient,Sedentary,Yes,,,,Yes,0
+106681,35,Female,Postmenopausal,No,Asian,Normal,Adequate,Sufficient,Sedentary,Yes,Moderate,,Corticosteroids,Yes,1
+108073,21,Male,Normal,No,Caucasian,Normal,Low,Insufficient,Active,No,Moderate,Hyperthyroidism,Corticosteroids,No,0
+104327,90,Male,Normal,Yes,African American,Normal,Low,Sufficient,Sedentary,Yes,Moderate,Rheumatoid Arthritis,,No,1
+109947,35,Male,Postmenopausal,No,Caucasian,Underweight,Low,Insufficient,Sedentary,No,,Rheumatoid Arthritis,,No,1
+104681,18,Male,Normal,No,Caucasian,Normal,Low,Insufficient,Active,No,,Rheumatoid Arthritis,,Yes,0
+107207,83,Male,Normal,No,African American,Normal,Low,Sufficient,Sedentary,No,,Rheumatoid Arthritis,,No,1
+106916,58,Male,Postmenopausal,Yes,Asian,Normal,Low,Sufficient,Sedentary,No,,,Corticosteroids,No,1
+104997,73,Female,Postmenopausal,No,Caucasian,Underweight,Low,Insufficient,Sedentary,No,Moderate,Rheumatoid Arthritis,,Yes,1
+101904,63,Female,Normal,Yes,African American,Underweight,Adequate,Insufficient,Sedentary,No,Moderate,,Corticosteroids,Yes,1
+104189,63,Male,Postmenopausal,Yes,Asian,Underweight,Adequate,Sufficient,Active,No,,Hyperthyroidism,Corticosteroids,Yes,1
+103132,22,Male,Normal,No,Caucasian,Underweight,Low,Insufficient,Sedentary,Yes,,Rheumatoid Arthritis,,Yes,0
+106932,38,Male,Postmenopausal,Yes,Asian,Normal,Adequate,Insufficient,Sedentary,Yes,,,,No,0
+108026,34,Male,Normal,No,Caucasian,Underweight,Low,Sufficient,Active,No,,Hyperthyroidism,,Yes,0
+105153,53,Male,Normal,Yes,Asian,Underweight,Adequate,Sufficient,Sedentary,No,,,Corticosteroids,No,1
+103775,88,Female,Normal,No,African American,Normal,Low,Insufficient,Active,Yes,,Hyperthyroidism,Corticosteroids,No,1
+105945,18,Male,Postmenopausal,No,African American,Normal,Adequate,Insufficient,Sedentary,No,,Rheumatoid Arthritis,Corticosteroids,No,0
+102516,82,Male,Normal,No,Asian,Underweight,Adequate,Insufficient,Active,Yes,Moderate,,,Yes,1
+101008,34,Female,Postmenopausal,Yes,African American,Normal,Adequate,Insufficient,Sedentary,No,Moderate,Hyperthyroidism,Corticosteroids,Yes,0
+107441,62,Male,Postmenopausal,No,African American,Normal,Adequate,Insufficient,Active,Yes,,Hyperthyroidism,,No,1
+102709,23,Female,Postmenopausal,Yes,Caucasian,Underweight,Adequate,Insufficient,Active,Yes,Moderate,Rheumatoid Arthritis,,No,0
+107904,21,Male,Postmenopausal,Yes,Asian,Underweight,Low,Insufficient,Active,No,Moderate,,Corticosteroids,Yes,0
+107539,45,Female,Normal,Yes,Caucasian,Normal,Adequate,Insufficient,Active,No,,,,Yes,1
+106401,53,Male,Normal,Yes,African American,Underweight,Adequate,Insufficient,Active,No,Moderate,Rheumatoid Arthritis,,Yes,1
+108830,35,Female,Normal,Yes,Asian,Underweight,Low,Insufficient,Active,Yes,Moderate,Rheumatoid Arthritis,,No,0
+105896,20,Female,Postmenopausal,Yes,African American,Normal,Low,Insufficient,Active,Yes,Moderate,,Corticosteroids,No,0
+108784,18,Female,Normal,Yes,Asian,Underweight,Low,Sufficient,Sedentary,No,,Rheumatoid Arthritis,Corticosteroids,No,1
+106831,81,Male,Normal,No,Caucasian,Underweight,Adequate,Insufficient,Active,No,,,Corticosteroids,No,1
+102067,34,Female,Normal,No,African American,Underweight,Low,Insufficient,Sedentary,Yes,,,,No,0
+104155,75,Male,Normal,No,Asian,Normal,Adequate,Sufficient,Active,Yes,,Rheumatoid Arthritis,Corticosteroids,Yes,1
+109797,46,Male,Postmenopausal,No,African American,Underweight,Low,Sufficient,Active,No,Moderate,Rheumatoid Arthritis,,No,1
+107336,22,Male,Postmenopausal,Yes,Caucasian,Normal,Adequate,Insufficient,Active,Yes,,Hyperthyroidism,Corticosteroids,No,0
+106215,38,Female,Normal,No,African American,Underweight,Adequate,Sufficient,Sedentary,Yes,,Rheumatoid Arthritis,,Yes,0
+105468,68,Male,Normal,No,Caucasian,Normal,Adequate,Sufficient,Active,No,,Hyperthyroidism,,Yes,1
+109423,19,Female,Normal,Yes,Caucasian,Normal,Low,Insufficient,Sedentary,Yes,,Rheumatoid Arthritis,Corticosteroids,No,0
+109161,23,Female,Postmenopausal,No,Asian,Normal,Adequate,Sufficient,Active,No,,Hyperthyroidism,Corticosteroids,Yes,0
+109343,19,Female,Normal,Yes,Asian,Normal,Adequate,Sufficient,Active,Yes,,Hyperthyroidism,,No,0
+109881,19,Female,Normal,No,Caucasian,Underweight,Adequate,Insufficient,Active,Yes,Moderate,,Corticosteroids,Yes,0
+107805,77,Male,Normal,Yes,African American,Normal,Low,Sufficient,Active,No,,Hyperthyroidism,,Yes,1
+109647,43,Male,Normal,No,Caucasian,Normal,Adequate,Insufficient,Sedentary,No,Moderate,,Corticosteroids,Yes,1
+105522,36,Male,Normal,Yes,Caucasian,Underweight,Adequate,Sufficient,Active,Yes,Moderate,Rheumatoid Arthritis,Corticosteroids,Yes,1
+107852,50,Male,Postmenopausal,No,Asian,Underweight,Low,Sufficient,Sedentary,Yes,Moderate,Rheumatoid Arthritis,Corticosteroids,Yes,1
+101438,34,Male,Normal,Yes,Asian,Normal,Adequate,Insufficient,Active,Yes,Moderate,,,No,0
+103645,34,Male,Normal,Yes,Caucasian,Underweight,Low,Sufficient,Sedentary,No,Moderate,Hyperthyroidism,Corticosteroids,No,0
+109438,18,Male,Normal,No,Asian,Normal,Low,Sufficient,Active,No,,Rheumatoid Arthritis,,Yes,0
+101327,20,Male,Normal,Yes,Caucasian,Underweight,Adequate,Sufficient,Sedentary,Yes,Moderate,,Corticosteroids,Yes,0
+107015,38,Male,Postmenopausal,Yes,Asian,Normal,Adequate,Sufficient,Sedentary,No,Moderate,Rheumatoid Arthritis,,No,0
+104455,34,Female,Postmenopausal,Yes,Caucasian,Normal,Low,Insufficient,Sedentary,Yes,,Hyperthyroidism,Corticosteroids,Yes,0
+104364,23,Male,Postmenopausal,Yes,Caucasian,Normal,Adequate,Sufficient,Active,Yes,Moderate,,,No,0
+101615,57,Female,Postmenopausal,Yes,African American,Normal,Low,Sufficient,Active,No,Moderate,Hyperthyroidism,,No,1
+101459,41,Female,Postmenopausal,Yes,Caucasian,Underweight,Low,Insufficient,Active,Yes,,Hyperthyroidism,,No,1
+101130,20,Female,Postmenopausal,Yes,African American,Normal,Low,Insufficient,Sedentary,Yes,Moderate,Rheumatoid Arthritis,,No,0
+106789,19,Male,Normal,No,Caucasian,Underweight,Adequate,Sufficient,Active,No,Moderate,,,Yes,0
+105693,90,Male,Normal,Yes,Caucasian,Normal,Low,Sufficient,Active,No,Moderate,,,No,1
+107808,20,Female,Postmenopausal,No,African American,Normal,Adequate,Insufficient,Active,Yes,,,,No,1
+104468,21,Female,Normal,Yes,Caucasian,Underweight,Adequate,Insufficient,Active,Yes,,Rheumatoid Arthritis,,No,0
+106081,18,Female,Postmenopausal,No,African American,Underweight,Low,Insufficient,Active,Yes,Moderate,Hyperthyroidism,Corticosteroids,No,0
+102035,85,Female,Normal,Yes,Caucasian,Normal,Adequate,Insufficient,Active,Yes,Moderate,Rheumatoid Arthritis,,No,1
+103515,43,Male,Postmenopausal,No,Caucasian,Normal,Adequate,Sufficient,Active,No,Moderate,,Corticosteroids,Yes,1
+106734,29,Female,Normal,No,Asian,Normal,Low,Insufficient,Active,No,Moderate,Rheumatoid Arthritis,,No,0
+106014,18,Male,Normal,Yes,Caucasian,Normal,Low,Sufficient,Sedentary,Yes,,Hyperthyroidism,,No,0
+104173,47,Male,Postmenopausal,Yes,African American,Underweight,Adequate,Sufficient,Sedentary,No,,,Corticosteroids,Yes,1
+101429,38,Male,Postmenopausal,No,Caucasian,Normal,Low,Sufficient,Active,Yes,,Rheumatoid Arthritis,Corticosteroids,Yes,0
+103376,26,Female,Postmenopausal,No,Asian,Underweight,Adequate,Insufficient,Active,Yes,Moderate,,,No,0
+109283,51,Female,Postmenopausal,Yes,Asian,Normal,Adequate,Sufficient,Sedentary,Yes,,Hyperthyroidism,,No,1
+105013,44,Male,Postmenopausal,Yes,Caucasian,Underweight,Low,Sufficient,Active,No,Moderate,Rheumatoid Arthritis,Corticosteroids,Yes,1
+105992,21,Female,Normal,No,Caucasian,Underweight,Adequate,Insufficient,Active,Yes,Moderate,Rheumatoid Arthritis,Corticosteroids,No,0
+101732,18,Male,Normal,No,Asian,Underweight,Low,Sufficient,Active,No,Moderate,Rheumatoid Arthritis,Corticosteroids,No,0
+106472,49,Male,Postmenopausal,Yes,African American,Underweight,Low,Sufficient,Active,No,,Rheumatoid Arthritis,Corticosteroids,No,1
+106033,21,Male,Postmenopausal,No,Asian,Normal,Adequate,Insufficient,Active,No,,,Corticosteroids,Yes,0
+107193,18,Male,Normal,Yes,African American,Underweight,Low,Sufficient,Sedentary,No,,,,No,0
+101952,19,Female,Normal,No,African American,Underweight,Adequate,Insufficient,Sedentary,Yes,Moderate,Rheumatoid Arthritis,Corticosteroids,Yes,0
+108356,21,Female,Postmenopausal,No,African American,Normal,Adequate,Insufficient,Active,Yes,Moderate,Hyperthyroidism,,Yes,0
+107079,22,Female,Postmenopausal,Yes,African American,Normal,Low,Insufficient,Sedentary,No,Moderate,,Corticosteroids,Yes,0
+103739,34,Male,Postmenopausal,Yes,Asian,Normal,Low,Insufficient,Sedentary,Yes,,,Corticosteroids,No,0
+104726,66,Male,Normal,No,African American,Underweight,Low,Insufficient,Active,No,Moderate,Rheumatoid Arthritis,Corticosteroids,No,1
+102176,38,Female,Normal,No,African American,Underweight,Low,Sufficient,Active,Yes,Moderate,Rheumatoid Arthritis,,No,0
+105818,36,Female,Normal,No,Asian,Underweight,Adequate,Insufficient,Active,Yes,Moderate,Rheumatoid Arthritis,Corticosteroids,No,1
+103595,62,Male,Normal,No,Asian,Normal,Adequate,Insufficient,Active,Yes,,Rheumatoid Arthritis,Corticosteroids,Yes,1
+102290,38,Male,Normal,No,Caucasian,Normal,Low,Insufficient,Active,No,,,,No,0
+107264,21,Male,Normal,Yes,Caucasian,Normal,Low,Sufficient,Sedentary,No,Moderate,,Corticosteroids,No,0
+103244,80,Male,Normal,Yes,Caucasian,Normal,Adequate,Insufficient,Sedentary,No,Moderate,Rheumatoid Arthritis,Corticosteroids,Yes,1
+104948,20,Female,Normal,Yes,Caucasian,Normal,Low,Sufficient,Active,No,Moderate,Hyperthyroidism,,Yes,0
+104337,21,Male,Postmenopausal,Yes,Caucasian,Normal,Low,Sufficient,Sedentary,No,,Hyperthyroidism,Corticosteroids,No,1
+104602,87,Female,Normal,No,Asian,Normal,Adequate,Sufficient,Sedentary,Yes,,,,No,1
+109604,79,Male,Postmenopausal,Yes,African American,Underweight,Adequate,Insufficient,Active,No,Moderate,Rheumatoid Arthritis,Corticosteroids,No,1
+107423,63,Female,Normal,Yes,Caucasian,Normal,Adequate,Insufficient,Sedentary,No,,Rheumatoid Arthritis,,No,1
+106219,29,Male,Normal,Yes,Caucasian,Underweight,Adequate,Sufficient,Active,Yes,Moderate,Rheumatoid Arthritis,,Yes,1
+102617,26,Female,Postmenopausal,No,Asian,Normal,Low,Sufficient,Sedentary,No,,Hyperthyroidism,,No,0
+101687,41,Male,Normal,Yes,Asian,Underweight,Adequate,Insufficient,Sedentary,No,,Hyperthyroidism,Corticosteroids,No,1
+103860,53,Female,Normal,No,African American,Underweight,Low,Sufficient,Sedentary,Yes,,Hyperthyroidism,Corticosteroids,No,1
+103452,20,Male,Normal,No,Asian,Normal,Adequate,Sufficient,Active,Yes,Moderate,,,No,0
+102782,63,Male,Normal,No,Asian,Normal,Adequate,Sufficient,Sedentary,No,Moderate,,,No,1
+103832,50,Female,Normal,No,African American,Normal,Adequate,Insufficient,Active,Yes,Moderate,Rheumatoid Arthritis,,No,1
+109714,18,Male,Postmenopausal,No,African American,Normal,Adequate,Insufficient,Active,Yes,,Rheumatoid Arthritis,Corticosteroids,Yes,0
+103213,61,Male,Normal,No,Caucasian,Normal,Adequate,Insufficient,Active,No,Moderate,,Corticosteroids,No,1
+102738,20,Male,Normal,Yes,Asian,Normal,Low,Sufficient,Active,Yes,Moderate,Hyperthyroidism,Corticosteroids,No,0
+108497,20,Male,Postmenopausal,No,Asian,Normal,Adequate,Insufficient,Active,No,Moderate,Hyperthyroidism,,No,0
+104336,66,Male,Normal,Yes,Caucasian,Normal,Adequate,Sufficient,Active,No,,Rheumatoid Arthritis,Corticosteroids,No,1
+101766,78,Male,Postmenopausal,No,African American,Underweight,Adequate,Sufficient,Active,Yes,,Hyperthyroidism,Corticosteroids,No,1
+108823,19,Male,Postmenopausal,Yes,Caucasian,Underweight,Adequate,Sufficient,Sedentary,Yes,,Hyperthyroidism,Corticosteroids,No,0
+106156,19,Female,Normal,Yes,Caucasian,Underweight,Low,Sufficient,Sedentary,Yes,,Hyperthyroidism,,No,0
+104622,18,Male,Normal,Yes,African American,Underweight,Low,Insufficient,Active,Yes,Moderate,Rheumatoid Arthritis,Corticosteroids,No,0
+101835,57,Female,Normal,Yes,Asian,Underweight,Adequate,Insufficient,Active,No,,Rheumatoid Arthritis,Corticosteroids,No,1
+104483,59,Female,Normal,Yes,Asian,Normal,Low,Sufficient,Sedentary,Yes,Moderate,Rheumatoid Arthritis,Corticosteroids,Yes,1
+105384,20,Male,Postmenopausal,Yes,Caucasian,Underweight,Low,Insufficient,Active,No,Moderate,Hyperthyroidism,Corticosteroids,No,0
+101620,22,Female,Postmenopausal,No,Caucasian,Underweight,Adequate,Sufficient,Sedentary,No,Moderate,Hyperthyroidism,,No,0
+102911,26,Male,Postmenopausal,Yes,African American,Underweight,Low,Insufficient,Sedentary,No,,Hyperthyroidism,,No,0
+109859,21,Male,Postmenopausal,No,African American,Normal,Adequate,Sufficient,Active,Yes,,Rheumatoid Arthritis,,No,0
+108709,81,Female,Postmenopausal,Yes,African American,Normal,Low,Insufficient,Sedentary,No,,Rheumatoid Arthritis,,No,1
+107593,69,Male,Normal,No,Caucasian,Normal,Low,Insufficient,Active,Yes,,Rheumatoid Arthritis,,No,1
+103421,38,Female,Normal,Yes,Caucasian,Normal,Low,Insufficient,Active,No,Moderate,,Corticosteroids,No,1
+101207,20,Female,Postmenopausal,Yes,African American,Underweight,Low,Sufficient,Sedentary,No,Moderate,Rheumatoid Arthritis,,Yes,0
+106727,22,Female,Postmenopausal,No,African American,Normal,Adequate,Insufficient,Sedentary,No,,,Corticosteroids,Yes,0
+106733,25,Male,Normal,No,Asian,Underweight,Adequate,Insufficient,Sedentary,No,,Rheumatoid Arthritis,Corticosteroids,No,0
+101832,29,Female,Normal,No,Asian,Underweight,Adequate,Sufficient,Sedentary,No,Moderate,,Corticosteroids,No,0
+104727,78,Female,Normal,Yes,Caucasian,Normal,Low,Sufficient,Sedentary,Yes,,Hyperthyroidism,,Yes,1
+109625,18,Male,Postmenopausal,Yes,Caucasian,Normal,Low,Insufficient,Active,Yes,Moderate,,,Yes,1
+104957,55,Male,Normal,No,Asian,Underweight,Low,Sufficient,Sedentary,Yes,,,,No,1
+108459,20,Male,Postmenopausal,No,Caucasian,Underweight,Adequate,Insufficient,Active,Yes,,Hyperthyroidism,Corticosteroids,No,0
+104133,34,Male,Postmenopausal,No,Asian,Normal,Low,Sufficient,Sedentary,Yes,Moderate,,,Yes,0
+105413,81,Male,Normal,No,African American,Normal,Adequate,Insufficient,Sedentary,No,,Hyperthyroidism,,Yes,1
+106550,29,Female,Normal,Yes,Caucasian,Normal,Adequate,Sufficient,Sedentary,No,Moderate,Hyperthyroidism,Corticosteroids,No,0
+102368,45,Male,Normal,Yes,Caucasian,Normal,Low,Insufficient,Active,No,,Hyperthyroidism,Corticosteroids,No,1
+108188,43,Male,Normal,No,African American,Underweight,Adequate,Insufficient,Sedentary,No,,,,Yes,1
+107837,26,Female,Postmenopausal,Yes,African American,Underweight,Adequate,Insufficient,Active,Yes,Moderate,,Corticosteroids,Yes,0
+102130,47,Female,Normal,No,Caucasian,Underweight,Adequate,Insufficient,Active,Yes,,Rheumatoid Arthritis,,Yes,1
+109737,67,Male,Postmenopausal,Yes,African American,Normal,Adequate,Sufficient,Sedentary,No,Moderate,Rheumatoid Arthritis,Corticosteroids,No,1
+108549,29,Female,Normal,Yes,Caucasian,Underweight,Low,Sufficient,Sedentary,Yes,,Hyperthyroidism,Corticosteroids,No,1
+109127,26,Male,Normal,Yes,Caucasian,Normal,Low,Insufficient,Sedentary,No,,,Corticosteroids,Yes,0
+106449,31,Male,Postmenopausal,Yes,Caucasian,Underweight,Low,Insufficient,Active,Yes,,,,Yes,1
+101209,69,Female,Normal,No,African American,Underweight,Adequate,Insufficient,Sedentary,Yes,,Hyperthyroidism,,Yes,1
+106405,21,Male,Normal,Yes,African American,Underweight,Low,Insufficient,Active,No,,Rheumatoid Arthritis,,No,0
+106077,86,Male,Normal,Yes,Asian,Underweight,Adequate,Insufficient,Sedentary,Yes,Moderate,Rheumatoid Arthritis,,No,1
+104083,64,Female,Normal,Yes,Caucasian,Normal,Adequate,Insufficient,Sedentary,No,Moderate,Rheumatoid Arthritis,Corticosteroids,Yes,1
+108228,29,Male,Normal,Yes,Asian,Underweight,Adequate,Sufficient,Sedentary,No,Moderate,Rheumatoid Arthritis,Corticosteroids,No,0

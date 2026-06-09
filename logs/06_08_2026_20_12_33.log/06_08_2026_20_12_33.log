@@ -1,0 +1,13 @@
+[2026-06-08 20:12:33,785] root - INFO - Starting data ingestion method
+[2026-06-08 20:12:33,805] root - INFO - Train test split initiated
+[2026-06-08 20:12:33,817] root - INFO - Data ingestion successfully
+[2026-06-08 20:12:33,824] root - INFO - Train aur Test data read ho gaya hai
+[2026-06-08 20:12:33,825] root - INFO - Categorical columns: ['Gender', 'Hormonal Changes', 'Family History', 'Race/Ethnicity', 'Body Weight', 'Calcium Intake', 'Vitamin D Intake', 'Physical Activity', 'Smoking', 'Alcohol Consumption', 'Medical Conditions', 'Medications', 'Prior Fractures']
+[2026-06-08 20:12:33,825] root - INFO - Numerical columns: ['Age', 'Age_Hormonal_Risk', 'Age_Underweight_Risk', 'Sedentary_LowCalcium', 'FamilyHistory_Age_Risk', 'Combined_Risk_Score']
+[2026-06-08 20:12:33,827] root - INFO - Preprocessor ko Train aur Test data par apply kar rahe hain...
+[2026-06-08 20:12:33,852] root - INFO - Processed object ko save kar rahe hain...
+[2026-06-08 20:12:33,917] root - INFO - Splitting training and test input
+[2026-06-08 20:12:33,917] root - INFO - Evaluating models
+[2026-06-08 20:12:34,249] root - INFO - Best model found:Random Forest
+[2026-06-08 20:12:34,265] root - INFO - Model Evaluation process started
+[2026-06-08 20:12:34,290] root - INFO - Model evaluation successfully complete ho gaya
